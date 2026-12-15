@@ -1,13 +1,13 @@
-# Titulo de documento 
-## Sub titulo del documento
+# Título de documento
+## Subtítulo del documento
 
-[Logo](https://img.shields.io/badge/github-repo-blue?logo=github)
+![Logo](https://img.shields.io/badge/github-repo-blue?logo=github)
 
-Comentatios
+Comentarios
+
 - Datos para actualización
 - Otros datos de actualización
 
-[Datos](https://img.shields.io/badge/coverage-95%25-orange) 
-
+![Datos](https://img.shields.io/badge/coverage-95%25-orange)
 
 
